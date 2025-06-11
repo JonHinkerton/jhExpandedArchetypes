@@ -21,23 +21,6 @@
             "FailSilentlyIfNoTarget": false,
             "Getters": [
               {
-                "$type": "ba648cd4033740aa987af4b641d583de, CheckAbilityWeaponFamilyGetter",
-                "name": "$CheckAbilityWeaponFamilyGetter$77bab60c-0fb8-4dda-a0f9-91fcbbd20dd6",
-                "Settings": {
-                  "Progression": "AsIs",
-                  "m_CustomProgression": [],
-                  "m_StartLevel": 0,
-                  "m_StepLevel": 0,
-                  "Negate": false,
-                  "Limit": "None",
-                  "Min": 0,
-                  "Max": 0
-                },
-                "Families": [
-                  "Melta"
-                ]
-              },
-              {
                 "$type": "4a65f37aabb64aaa8d459f405fb5e369, CheckAbilityWeaponTwoHandedGetter",
                 "name": "$CheckAbilityWeaponTwoHandedGetter$1b03a5435be04a75ae1acb7cc59cd0b5",
                 "Settings": {
