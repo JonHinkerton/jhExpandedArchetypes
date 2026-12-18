@@ -4,25 +4,25 @@
             "Text": "Disengage"
         },
 		"36c928a1-e769-4ce3-916e-6ba035e151e4": {
-            "Text": "The Operator moves up to 3 squares without provoking attacks of opportunity and becomes the lowest priority target for opponents for one turn. Using this ability ends the Operator's movement for the turn."
+            "Text": "The Operative moves up to 3 squares without provoking attacks of opportunity and becomes the lowest priority target for opponents for one turn. Using this ability ends the Operator's movement for the turn."
         },
 		"41f37936-20e5-4ec9-8e37-1246fffd3b96": {
             "Text": "Marked Target"
         },
 		"91418397-dd85-41b7-9279-92242bfdd7fd": {
-            "Text": "When all exploit stacks would be removed by Expose Weakness, one exploit stack will remain."
+            "Text": "When all {g|Encyclopedia:Exploit}exploit{/g} stacks would be removed by Expose Weakness, one stack will remain."
         },
 		"af7f4d8d-55d1-4310-b1a7-ed94dd2c1ab2": {
             "Text": "Vanish"
         },
 		"9f23de27-0cce-469d-b7ab-c30d5226abcb": {
-            "Text": "When the Operator uses perfect spot they become the lowest priority target for enemies for one turn."
+            "Text": "When the Operative uses Perfect Spot they become the lowest priority target for enemies for one turn."
         },
 		"aa771d30-f371-4bf7-b55a-0f66f4eacbc4": {
             "Text": "Backstab"
         },
 		"013ae2c9-39c9-4eca-bb35-61ab418cf934": {
-            "Text": "After an Operator has become the lowest priority target they gain +10% damage for the remainder of the turn."
+            "Text": "After an Operative has become the lowest priority target they gain +10% damage for the remainder of the turn."
         },
 		"621f8481-8b66-4ca1-8361-86ee685ca0aa": {
             "Text": "Pistol Whip"
@@ -46,7 +46,7 @@
             "Text": "Push Pull"
         },
         "51d032a2-69ba-47bc-ac5b-7f0a3e92d06a": {
-            "Text": "The cost of a Soldier's attacks with a shotgun are reduced by -1 AP"
+            "Text": "The cost of a Soldier's attacks with a shotgun is reduced by 1 AP (minimum 1)."
         },
 		"38439013-bc79-4a94-b47e-a1bc949c9f95": {
             "Text": "Butt Strike"
