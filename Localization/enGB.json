@@ -4,13 +4,13 @@
             "Text": "Disengage"
         },
 		"36c928a1-e769-4ce3-916e-6ba035e151e4": {
-            "Text": "The Operative moves up to 3 squares without provoking attacks of opportunity and becomes the lowest priority target for opponents for one turn. Using this ability ends the Operator's movement for the turn."
+            "Text": "The Operative moves up to 3 squares without provoking attacks of opportunity and becomes the lowest priority target for opponents for one turn. Using this ability ends the Operative's movement for the turn."
         },
 		"41f37936-20e5-4ec9-8e37-1246fffd3b96": {
             "Text": "Marked Target"
         },
 		"91418397-dd85-41b7-9279-92242bfdd7fd": {
-            "Text": "When all {g|Encyclopedia:Exploit}exploit{/g} stacks would be removed by Expose Weakness, one stack will remain."
+            "Text": "When all {g|Encyclopedia:Exploit}exploit{/g} stacks would be removed by {g|f:197b8a8a12b0442db7ffee1067cf3d97}Expose Weakness{/g}, one stack will remain."
         },
 		"af7f4d8d-55d1-4310-b1a7-ed94dd2c1ab2": {
             "Text": "Vanish"
@@ -28,7 +28,7 @@
             "Text": "Pistol Whip"
         },
 		"6729cd2f-21da-4488-b74b-22c04380ec78": {
-            "Text": "The Soldier makes a melee attack with a ranged weapon, dealing {uip|Damage|22d6c1b32a6d47f4899a370e28cf16f9} {g|Encyclopedia:DamageGlossary}damage{/g} instead of weapon damage and possibly leaving them stunned. This attack does not count toward the attack limit per turn."
+            "Text": "The Soldier makes a {g|Encyclopedia:MeleeAttacksGlossary}melee{/g} attack with a ranged weapon, dealing {uip|Damage|22d6c1b32a6d47f4899a370e28cf16f9} {g|Encyclopedia:DamageGlossary}damage{/g} instead of weapon damage and possibly leaving them stunned. This attack does not count toward the attack limit per turn."
         },
 		"3b779166-1be2-488b-a1cb-834379b119ad": {
             "Text": "Street Sweeper"
@@ -46,7 +46,7 @@
             "Text": "Push Pull"
         },
         "51d032a2-69ba-47bc-ac5b-7f0a3e92d06a": {
-            "Text": "The cost of a Soldier's attacks with a shotgun is reduced by 1 AP (minimum 1)."
+            "Text": "The Soldier's shotgun attacks cost -1 {g|Encyclopedia:ActionPoints}AP{/g} (minimum 1)."
         },
 		"38439013-bc79-4a94-b47e-a1bc949c9f95": {
             "Text": "Butt Strike"
@@ -58,19 +58,19 @@
             "Text": "Deeds Not Words"
         },
 		"1b8f61ad-f9a1-4574-815a-cb4e667b9145": {
-            "Text": "The Officer increases all attributes by twice their Fellowship Bonus until the end of the turn."
+            "Text": "The {g|Encyclopedia:CareerLeaderGlossary}Officer{/g} increases all {g|Encyclopedia:Characteristic}characteristics{/g} by twice their {g|Encyclopedia:WarhammerFellowship}Fellowship{/g} Bonus until the end of the turn."
         },
 		"258cd524-6784-40ff-acaf-6ce66980af3e": {
             "Text": "Audacity"
         },
 		"54f4cb6f-e044-40d5-a88c-65f66263c2a6": {
-            "Text": "If the Officer's Fellowship is higher than their Agility, their Dodge will be calculated from Fellowship instead."
+            "Text": "If the {g|Encyclopedia:CareerLeaderGlossary}Officer's{/g} {g|Encyclopedia:WarhammerFellowship}Fellowship{/g} is higher than their {g|Encyclopedia:WarhammerAgility}Agility{/g}, their {g|Encyclopedia:DodgeGlossary}dodge{/g} is calculated using Fellowship instead."
         },
 		"49fc1b27-6b06-4a26-8292-778058d9522b": {
             "Text": "Shielded By Courage"
         },
 		"5e09004b-516a-49ec-bf79-88fd1e78d923": {
-            "Text": "When the Officer uses Deeds Not Words they also gain +10% armor."
+            "Text": "When the Officer uses Deeds Not Words, they also gain +10% {g|Encyclopedia:WarhammerArmourGlossary}armour{/g}."
         },
 		"9409a95b-eec6-4dcc-a195-b83de2719bdc": {
             "Text": "Guide My Hand"
@@ -112,7 +112,7 @@
             "Text": "No Scope"
         },
         "a33d9b90-9176-4d5f-bb48-ec047c157b0f": {
-            "Text": "The cost of a Deadeye Shot is reduced by -1 AP"
+            "Text": "The cost of a Deadeye Shot is reduced by -1 {g|Encyclopedia:ActionPoints}AP{/g}."
         },
         "1ffd7b1d-f9bd-49cc-9e83-001b07e5a61f": {
             "Text": "Suppressive Fire"
@@ -130,7 +130,7 @@
             "Text": "Noosphere Hacker"
         },
         "13fa01c3-28a6-4a1b-8243-e6db37619406": {
-            "Text": "The Operative gains +10 to Tech Use and Logic."
+            "Text": "The Operative gains +10 to Tech-Use and Logic."
         },
         "0220d10e-cf62-43f2-89f9-84828701b6a0": {
             "Text": "Cleave Through"
@@ -142,7 +142,7 @@
             "Text": "Overhead Smash"
         },
         "5c0c64e8-9c40-48b6-80a7-74aef949a56b": {
-            "Text": "Hits with two handed weapons have an additional 10% armor penetration."
+            "Text": "Attacks using two handed weapons have an additional 10% armor penetration."
         }
     }
 }
