@@ -22,19 +22,19 @@
             "Text": "Backstab"
         },
 		"013ae2c9-39c9-4eca-bb35-61ab418cf934": {
-            "Text": "After an {g|Encyclopedia:CareerAdeptGlossary}Operative{/g} has become the lowest {g|Encyclopedia:PriorityTarget}priority target{/g} they gain +10% {g|Encyclopedia:DamageGlossary}damage{/g} for the remainder of the {g|Encyclopedia:Turn}turn{/g}."
+            "Text": "After an {g|Encyclopedia:CareerAdeptGlossary}Operative{/g} has become the lowest {g|Encyclopedia:PriorityTarget}priority target{/g}, they gain +10% {g|Encyclopedia:DamageGlossary}damage{/g} for the remainder of the {g|Encyclopedia:Turn}turn{/g}."
         },
 		"621f8481-8b66-4ca1-8361-86ee685ca0aa": {
             "Text": "Pistol Whip"
         },
 		"6729cd2f-21da-4488-b74b-22c04380ec78": {
-            "Text": "The Soldier makes a {g|Encyclopedia:MeleeAttacksGlossary}melee{/g} attack with a ranged weapon, dealing {uip|Damage|22d6c1b32a6d47f4899a370e28cf16f9} {g|Encyclopedia:DamageGlossary}damage{/g} instead of weapon damage and possibly leaving them stunned. This attack does not count toward the attack limit per turn."
+            "Text": "The Soldier makes a {g|Encyclopedia:MeleeAttacksGlossary}melee{/g} attack with a ranged weapon, dealing {uip|Damage|22d6c1b32a6d47f4899a370e28cf16f9} {g|Encyclopedia:DamageGlossary}damage{/g} instead of weapon damage. The target must also pass a {g|Encyclopedia:WarhammerToughness}Toughness{/g} {g|Encyclopedia:ResistanceTest}resistance test{/g} or become {g|Encyclopedia:Stun}stunned{/g} for 1 {g|Encyclopedia:Round}round{/g}. This attack does not count toward the attack limit per {g|Encyclopedia:Turn}turn{/g}."
         },
 		"3b779166-1be2-488b-a1cb-834379b119ad": {
             "Text": "Street Sweeper"
         },
 		"04ee52b7-c43e-4c95-b062-cbaf73f06547": {
-            "Text": "The Soldier's shotgun shots force targets to {g|Encyclopedia:ResistanceTest}resist{/g} being {g|Encyclopedia:PushGlossary}pushed{/g} even if they miss."
+            "Text": "The Soldier's shotgun attacks force targets to {g|Encyclopedia:ResistanceTest}resist{/g} being {g|Encyclopedia:PushGlossary}pushed{/g} even if they miss."
         },
 		"102daa5c-54f4-459b-b691-3815ae613b17": {
             "Text": "Gut Shot"
@@ -52,7 +52,7 @@
             "Text": "Butt Strike"
         },
 		"12430c89-2d4f-49d4-8ece-daf1c7a4659b": {
-            "Text": "Using Pistol Whip with a two-handed ranged weapon does 50% more {g|Encyclopedia:DamageGlossary}damage{/g}."
+            "Text": "Using Pistol Whip with a two-handed ranged weapon deals 50% more {g|Encyclopedia:DamageGlossary}damage{/g}."
         },
 		"99fc5a04-190a-4549-a048-eb294a0f0b7a": {
             "Text": "Deeds Not Words"
@@ -82,25 +82,25 @@
             "Text": "Conflagration"
         },
 		"fd93ef92-60d3-4e84-a5ee-4a182e40d4ae": {
-            "Text": "Enemies hit by the Warrior's Flame and Melta attacks suffer additional levels of {g|Encyclopedia:BurningEffect}burning{/g} equal to the Warrior's {g|Encyclopedia:WarhammerBallisticSkill} Ballistic Skill{/g} {g|Encyclopedia:Bonus}bonus{/g}."
+            "Text": "Enemies hit by the {g|Encyclopedia:CareerFighterGlossary}Warrior{/g}'s Flame and Melta attacks suffer additional levels of {g|Encyclopedia:BurningEffect}burning{/g} equal to the Warrior's {g|Encyclopedia:WarhammerBallisticSkill} Ballistic Skill{/g} {g|Encyclopedia:Bonus}bonus{/g}."
         },
 		"43b89354-1d6a-42b6-8855-3662cf9023a9": {
             "Text": "Pyromaniac"
         },
 		"5f399f87-e123-4be5-beb0-89bed9ca941e": {
-            "Text": "When the {g|Encyclopedia:CareerFighterGlossary}Warrior{/g} uses a Flame or Melta weapon the first time in a round, they gain +1 {g|Encyclopedia:ActionPoints}AP{/g}."
+            "Text": "When the {g|Encyclopedia:CareerFighterGlossary}Warrior{/g} uses a Flame or Melta weapon the first time in a {g|Encyclopedia:Round}round{/g}, they gain +1 {g|Encyclopedia:ActionPoints}AP{/g}."
         },
 		"f4156b64-220a-48aa-8b95-ad68a8e96b62": {
             "Text": "Enveloping Flames"
         },
 		"fc2f1ba5-c525-469b-b287-4802d8aedde6": {
-            "Text": "The Warrior's Flame and Melta attacks gain minimum damage equal to half their {g|Encyclopedia:WarhammerBallisticSkill} Ballistic Skill{/g} {g|Encyclopedia:Bonus}bonus{/g}."
+            "Text": "The {g|Encyclopedia:CareerFighterGlossary}Warrior{/g}'s Flame and Melta attacks gain minimum {g|Encyclopedia:DamageGlossary}damage{/g} equal to half their {g|Encyclopedia:WarhammerBallisticSkill} Ballistic Skill{/g} {g|Encyclopedia:Bonus}bonus{/g}."
         },
 		"df87b88d-00a5-490f-9f41-09152d419b37": {
             "Text": "Fuel for the Fire"
         },
 		"b1fd07a1-17b7-4c09-b179-77d4d35e4634": {
-            "Text": "All {g|Encyclopedia:BurningEffect}burning{/g} targets within 2 cells of the Warrior suffer an instance of burning damage."
+            "Text": "All {g|Encyclopedia:BurningEffect}burning{/g} targets within 2 cells of the Warrior suffer an instance of burning {g|Encyclopedia:DamageGlossary}damage{/g}."
         },
         "a154e728-6bba-4033-9f63-151aeb8cb3e1": {
             "Text": "Sweep"
@@ -142,7 +142,7 @@
             "Text": "Overhead Smash"
         },
         "5c0c64e8-9c40-48b6-80a7-74aef949a56b": {
-            "Text": "Two-handed {g|Encyclopedia:MeleeAttacksGlossary}melee attacks{/g} have an additional 10% {g|Encyclopedia:ArmourPenetration}armour penetration{/g}."
+            "Text": "Two-handed {g|Encyclopedia:MeleeAttacksGlossary}melee attacks{/g} gain +10% {g|Encyclopedia:ArmourPenetration}armour penetration{/g}."
         }
     }
 }
