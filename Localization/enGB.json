@@ -4,7 +4,7 @@
             "Text": "Disengage"
         },
 		"36c928a1-e769-4ce3-916e-6ba035e151e4": {
-            "Text": "The Operative moves up to 3 squares without provoking attacks of opportunity and becomes the lowest priority target for opponents for one turn. Using this ability ends the Operative's movement for the turn."
+            "Text": "The {g|Encyclopedia:CareerAdeptGlossary}Operative{/g} moves up to 3 squares without provoking {g|Encyclopedia:AttackOfOpportunityFullGlossary}attacks of opportunity{/g} and becomes the lowest {g|Encyclopedia:PriorityTarget}priority target{/g} for opponents for one {g|Encyclopedia:Turn}turn{/g}. Using this ability ends the Operative's movement for the turn."
         },
 		"41f37936-20e5-4ec9-8e37-1246fffd3b96": {
             "Text": "Marked Target"
@@ -16,13 +16,13 @@
             "Text": "Vanish"
         },
 		"9f23de27-0cce-469d-b7ab-c30d5226abcb": {
-            "Text": "When the Operative uses Perfect Spot they become the lowest priority target for enemies for one turn."
+            "Text": "When the {g|Encyclopedia:CareerAdeptGlossary}Operative{/g} uses {g|f:d0f95ed472d542579026e8a8b8eb2bab}Perfect Spot{/g} they become the lowest {g|Encyclopedia:PriorityTarget}priority target{/g} for enemies for one {g|Encyclopedia:Turn}turn{/g}."
         },
 		"aa771d30-f371-4bf7-b55a-0f66f4eacbc4": {
             "Text": "Backstab"
         },
 		"013ae2c9-39c9-4eca-bb35-61ab418cf934": {
-            "Text": "After an Operative has become the lowest priority target they gain +10% damage for the remainder of the turn."
+            "Text": "After an {g|Encyclopedia:CareerAdeptGlossary}Operative{/g} has become the lowest {g|Encyclopedia:PriorityTarget}priority target{/g} they gain +10% {g|Encyclopedia:DamageGlossary}damage{/g} for the remainder of the {g|Encyclopedia:Turn}turn{/g}."
         },
 		"621f8481-8b66-4ca1-8361-86ee685ca0aa": {
             "Text": "Pistol Whip"
@@ -34,7 +34,7 @@
             "Text": "Street Sweeper"
         },
 		"04ee52b7-c43e-4c95-b062-cbaf73f06547": {
-            "Text": "The Soldier's shotgun shots force targets to resist being pushed even if they miss."
+            "Text": "The Soldier's shotgun shots force targets to {g|Encyclopedia:ResistanceTest}resist{/g} being {g|Encyclopedia:PushGlossary}pushed{/g} even if they miss."
         },
 		"102daa5c-54f4-459b-b691-3815ae613b17": {
             "Text": "Gut Shot"
@@ -52,25 +52,25 @@
             "Text": "Butt Strike"
         },
 		"12430c89-2d4f-49d4-8ece-daf1c7a4659b": {
-            "Text": "Using Pistol Whip with a two-handed weapon does 50% more damage."
+            "Text": "Using Pistol Whip with a two-handed ranged weapon does 50% more {g|Encyclopedia:DamageGlossary}damage{/g}."
         },
 		"99fc5a04-190a-4549-a048-eb294a0f0b7a": {
             "Text": "Deeds Not Words"
         },
 		"1b8f61ad-f9a1-4574-815a-cb4e667b9145": {
-            "Text": "The {g|Encyclopedia:CareerLeaderGlossary}Officer{/g} increases all {g|Encyclopedia:Characteristic}characteristics{/g} by twice their {g|Encyclopedia:WarhammerFellowship}Fellowship{/g} Bonus until the end of the turn."
+            "Text": "The {g|Encyclopedia:CareerLeaderGlossary}Officer{/g} increases all of their {g|Encyclopedia:Characteristic}characteristics{/g} by twice their {g|Encyclopedia:WarhammerFellowship}Fellowship{/g} {g|Encyclopedia:Bonus}bonus{/g} until the end of the {g|Encyclopedia:Turn}turn{/g}."
         },
 		"258cd524-6784-40ff-acaf-6ce66980af3e": {
             "Text": "Audacity"
         },
 		"54f4cb6f-e044-40d5-a88c-65f66263c2a6": {
-            "Text": "If the {g|Encyclopedia:CareerLeaderGlossary}Officer's{/g} {g|Encyclopedia:WarhammerFellowship}Fellowship{/g} is higher than their {g|Encyclopedia:WarhammerAgility}Agility{/g}, their {g|Encyclopedia:DodgeGlossary}dodge{/g} is calculated using Fellowship instead."
+            "Text": "If the Officer's {g|Encyclopedia:WarhammerFellowship}Fellowship{/g} is higher than their {g|Encyclopedia:WarhammerAgility}Agility{/g}, their {g|Encyclopedia:DodgeGlossary}dodge{/g} is calculated using Fellowship instead."
         },
 		"49fc1b27-6b06-4a26-8292-778058d9522b": {
             "Text": "Shielded By Courage"
         },
 		"5e09004b-516a-49ec-bf79-88fd1e78d923": {
-            "Text": "When the Officer uses Deeds Not Words, they also gain +10% {g|Encyclopedia:WarhammerArmourGlossary}armour{/g}."
+            "Text": "When the {g|Encyclopedia:CareerLeaderGlossary}Officer{/g} uses Deeds Not Words, they also gain +10% {g|Encyclopedia:WarhammerArmourGlossary}armour{/g}."
         },
 		"9409a95b-eec6-4dcc-a195-b83de2719bdc": {
             "Text": "Guide My Hand"
@@ -82,31 +82,31 @@
             "Text": "Conflagration"
         },
 		"fd93ef92-60d3-4e84-a5ee-4a182e40d4ae": {
-            "Text": "Enemies hit by the Warrior's Flame and Melta attacks suffer Ballistic Skill Bonus additional levels of Burning."
+            "Text": "Enemies hit by the Warrior's Flame and Melta attacks suffer additional levels of {g|Encyclopedia:BurningEffect}burning{/g} equal to the Warrior's {g|Encyclopedia:WarhammerBallisticSkill} Ballistic Skill{/g} {g|Encyclopedia:Bonus}bonus{/g}."
         },
 		"43b89354-1d6a-42b6-8855-3662cf9023a9": {
             "Text": "Pyromaniac"
         },
 		"5f399f87-e123-4be5-beb0-89bed9ca941e": {
-            "Text": "When the Warrior uses a Flame or Melta weapon the first time in a round, they gain +1 AP."
+            "Text": "When the {g|Encyclopedia:CareerFighterGlossary}Warrior{/g} uses a Flame or Melta weapon the first time in a round, they gain +1 {g|Encyclopedia:ActionPoints}AP{/g}."
         },
 		"f4156b64-220a-48aa-8b95-ad68a8e96b62": {
             "Text": "Enveloping Flames"
         },
 		"fc2f1ba5-c525-469b-b287-4802d8aedde6": {
-            "Text": "The Warrior's Flame and Melta attacks gain Ballistic Skill Bonus/2 minimum damage."
+            "Text": "The Warrior's Flame and Melta attacks gain minimum damage equal to half their {g|Encyclopedia:WarhammerBallisticSkill} Ballistic Skill{/g} {g|Encyclopedia:Bonus}bonus{/g}."
         },
 		"df87b88d-00a5-490f-9f41-09152d419b37": {
             "Text": "Fuel for the Fire"
         },
 		"b1fd07a1-17b7-4c09-b179-77d4d35e4634": {
-            "Text": "All burning targets within 2 cells of the Warrior suffer an instance of burning damage."
+            "Text": "All {g|Encyclopedia:BurningEffect}burning{/g} targets within 2 cells of the Warrior suffer an instance of burning damage."
         },
         "a154e728-6bba-4033-9f63-151aeb8cb3e1": {
             "Text": "Sweep"
         },
         "068e131d-6760-44b2-9b05-f274fb53f5d3": {
-            "Text": "An adjacent target must make a fortitude save with a penalty equal to twice the fighter's strength bonus or fall prone."
+            "Text": "An adjacent target must make a {g|Encyclopedia:WarhammerToughness}Toughness{/g} {g|Encyclopedia:ResistanceTest}resistance test{/g} with a {g|Encyclopedia:Penalty}penalty{/g}  equal to twice the Warrior's {g|Encyclopedia:WarhammerStrength}Strength{/g} {g|Encyclopedia:Bonus}bonus{/g} or fall prone."
         },
         "d9a0851e-d8c9-403a-b670-382ee3e6dde0": {
             "Text": "No Scope"
@@ -118,31 +118,31 @@
             "Text": "Suppressive Fire"
         },
         "9337ca1a-6160-4f87-98c1-0e01e4dfdc29": {
-            "Text": "Targets hit by the Soldier's heavy weapon attacks are slowed."
+            "Text": "Targets hit by the Soldier's heavy weapon attacks are {g|Encyclopedia:SlowedEffect}slowed{/g}."
         },
         "8c4f5406-dede-4161-b7b2-9ffb3298d1ca": {
             "Text": "Big Guns"
         },
         "fd78b915-8531-417c-9c06-00f8d9c3b89c": {
-            "Text": "While wielding a heavy weapon, the Soldier gains +10 armor."
+            "Text": "While wielding a heavy weapon, the Soldier gains +10% {g|Encyclopedia:WarhammerArmourGlossary}armour{/g}."
         },
         "0423fd7a-e136-46ac-9907-251ace3397a2": {
             "Text": "Noosphere Hacker"
         },
         "13fa01c3-28a6-4a1b-8243-e6db37619406": {
-            "Text": "The Operative gains +10 to Tech-Use and Logic."
+            "Text": "The {g|Encyclopedia:CareerAdeptGlossary}Operative{/g} gains +10 to {g|Encyclopedia:SkillTechUse}Tech-Use{/g} and {g|Encyclopedia:SkillLogic}Logic{/g}."
         },
         "0220d10e-cf62-43f2-89f9-84828701b6a0": {
             "Text": "Cleave Through"
         },
         "8abfeea6-c834-4fb6-8d94-a98c90860f26": {
-            "Text": "Killing a target with a two handed weapon causes 50% damage to another enemy within 1 cell of the target."
+            "Text": "Killing a target with a two-handed {g|Encyclopedia:MeleeAttacksGlossary}melee attack{/g} causes half that much {g|Encyclopedia:DamageGlossary}damage{/g} to another enemy within 1 cell of the target."
         },
         "4596804d-f9d0-43f8-b98e-c66f1f5e635c": {
             "Text": "Overhead Smash"
         },
         "5c0c64e8-9c40-48b6-80a7-74aef949a56b": {
-            "Text": "Attacks using two handed weapons have an additional 10% armor penetration."
+            "Text": "Two-handed {g|Encyclopedia:MeleeAttacksGlossary}melee attacks{/g} have an additional 10% {g|Encyclopedia:ArmourPenetration}armour penetration{/g}."
         }
     }
 }
